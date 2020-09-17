@@ -1,6 +1,7 @@
 # Caer: Computer Vision for Humans
 A Computer Vision library in Python with powerful image processing operations, including support for Deep Learning models built using the Keras framework
 
+[![Downloads](https://pepy.tech/badge/caer)](https://pepy.tech/project/caer)
 [![license](https://img.shields.io/github/license/mashape/apistatus.svg?maxAge=2592000)](https://github.com/jasmcaus/caer/blob/master/LICENSE)
 
 ## Installation
