@@ -27,7 +27,7 @@ Following these guidelines will increase the likelihood of your pull request bei
 1.  Before pushing your PR to the repository, make sure that it builds perfectly fine on your local system.
 2.  Add enough information: like a meaningful title, the reason why you made the commit and a link to the issue page if you opened one for this PR.
 3.  Scope your PR to one issue. Before submitting, make sure the diff contains no unrelated changes. If you want to cover more than one issue, submit your changes for each as separate pull requests.
-4.  If you have added new functionality, you should update/create the relevant documentation, as well as add tests for it to the testsuite.
+4.  If you have added new functionality, you should update/create the relevant documentation.
 5.  Try not to include "oops" commits - ones that just fix an error in the previous commit. If you have those, then before submitting [squash](http://git-scm.com/book/en/Git-Tools-Rewriting-History#Squashing-Commits) those fixes directly into the commits where they belong.
 6.  Make sure to choose the right base branch and to follow the [[Coding_Style_Guide]] for your code.
 7. Make sure to add test for new functionality or test that reproduces fixed bug with related test data. Please do not add extra images or videos, if some of existing media files are suitable.
@@ -42,7 +42,7 @@ Testing and merging pull requests
 Happy End
 ---------
 
-1. Once the reviewer is fine with the pull request, a special approval comment :+1: is put, which signals Caer maintainers to merge your pull request.
+1. Once the reviewer is fine with the pull request, Caer's maintainers will merge your pull request.
 2. Last, but certainly not the least! Make sure you get due credit. We try to highlight all the contributions and list major ones in the [[ChangeLog]] and release announcements, but sometimes we may inadvertently forget to do that. Please do not hesitate to remind us, and we will update the ChangeLog accordingly.
 
 Happy Contributing!
