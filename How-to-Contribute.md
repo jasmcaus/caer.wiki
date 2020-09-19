@@ -1,20 +1,24 @@
-How to contribute to the Caer repository
+Contributing Guidelines
 ==========================================
 
-As an enthusiastic coder, we suppose you want to contribute some code to the Caer Python Package. For that purpose the Caer project now has a mirror on the GitHub, to simplify everyone's life! All bug fixes, new functionality, new tutorials etc. are (and should be) submitted via GitHub's mechanism of pull requests.
+If you have improvements to `caer`, send us your pull requests! We'd love to accept your patches! For those just getting started, Github has a [how to](https://help.github.com/articles/using-pull-requests/)All bug fixes, new functionality, new tutorials etc. are (and should be) submitted via GitHub's mechanism of pull requests.
+
+If you want to contribute, start working through the Caer codebase, navigate to the
+[Issues](https://github.com/jasmcaus/caer/issues) tab and start looking through interesting issues. 
+
+***NOTE***: Only original source code from you and other people that have been working on the PR can be accepted into the main repository.
+
 
 Before you start contributing you should
 ----------------------------------------
 
--   Make sure you agree to contribute your code under Caer MIT license.
+-   Make sure you agree to the `caer` MIT license before you contribute your code
 
--   If you are submitting a new algorithm implementation, do a quick search over internet to see whether the algorithm is patented or not. 
+-   If you are submitting a new algorithm implementation, do a quick search over the internet to see whether the algorithm is patented or not. 
 
--   If you are going to fix a bug, check that it's still exists. 
+-   If you are going to fix a bug, check that it hasn't yet been spotted or there is someone working on it. In the latter, you might provide support or suggestion in the issue or in the linked pull request.
 
--   Make sure that nobody beat you into fixing or reporting the issue by doing a search on the Github [Caer issues page](https://github.com/jasmcaus/caer/issues), and making sure that there isn't someone working on it. In the latter, you might provide support or suggestion in the issue or in the linked pull request.
-
--   If you have a question about the software, then this is **NOT** the right place. In order to post a decent question from the start, feel free to read the official [documentation](http://github.com/jasmcaus/caer/documentation.md).
+-   If you have a question about the software, then this is **NOT** the right place. Feel free to read the official [documentation](http://github.com/jasmcaus/caer/documentation.md) or if that does not help, you can contact one of the maintainers (use this as your last resort. Most of the time, we may not have the time to reply to your messages.)
 
 Before you open up anything on the Caer GitHub page, be sure that you are at the right place with your problem.
 
@@ -33,16 +37,11 @@ Following these guidelines will increase the likelihood of your pull request bei
 7. Make sure to add test for new functionality or test that reproduces fixed bug with related test data. Please do not add extra images or videos, if some of existing media files are suitable.
 
 
-Testing and merging pull requests
+The Process
 ---------------------------------
 
-2. Once you submit a pull request, one of Caer's developers will review your code. They may ask you to modify your pull request as needed. Please provide a timely response for reviewers (within weeks, not months), otherwise, your submission could be postponed or even rejected.
+One of our team members will be assigned to review your pull requests. Once the pull requests are approved and pass continuous integration checks, a `ready to pull` label will be applied to your change. This means we are working on getting your pull request submitted to our internal repository. Once the change has been submitted internally, your pull request will be merged automatically on GitHub.
 
-
-Happy End
----------
-
-1. Once the reviewer is fine with the pull request, Caer's maintainers will merge your pull request.
-2. Last, but certainly not the least! Make sure you get due credit. We try to highlight all the contributions and list major ones in the [[ChangeLog]] and release announcements, but sometimes we may inadvertently forget to do that. Please do not hesitate to remind us, and we will update the ChangeLog accordingly.
+Last, but certainly not the least! **Make sure you get due credit**. We try to highlight all the contributions and list major ones in the [[ChangeLog]] and release announcements, but sometimes we may inadvertently forget to do that. Please do not hesitate to remind us, and we will update the ChangeLog accordingly.
 
 Happy Contributing!
